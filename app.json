@@ -4,7 +4,7 @@
     "slug": "meuApp",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/image (1).png", 
+    "icon": "./assets/images/image1.png", 
     "scheme": "meuapp",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
@@ -14,23 +14,23 @@
     "android": {
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/images/image (1).png",
-        "backgroundImage": "./assets/images/image (1).png",
-        "monochromeImage": "./assets/images/image (1).png"
+        "foregroundImage": "./assets/images/image1.png",
+        "backgroundImage": "./assets/images/image1.png",
+        "monochromeImage": "./assets/images/image1.png"
       },
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false
     },
     "web": {
       "output": "static",
-      "favicon": "./assets/images/image (1).png"
+      "favicon": "./assets/images/image1.png"
     },
     "plugins": [
       "expo-router",
       [
         "expo-splash-screen",
         {
-          "image": "./assets/images/image (1).png",
+          "image": "./assets/images/image1.png",
           "imageWidth": 200,
           "resizeMode": "contain",
           "backgroundColor": "#ffffff",

@@ -8,6 +8,7 @@ import {
   TouchableOpacity,
   View,
   Alert,
+  Image,
 } from 'react-native';
 
 const LoginScreen = () => {
@@ -32,10 +33,17 @@ const LoginScreen = () => {
   return (
     <SafeAreaView style={styles.container}>
       <ScrollView contentContainerStyle={styles.scrollContainer}>
+        {/* LOGO */}
         <View style={styles.logoContainer}>
+          <Image
+            source={require('../../../assets/images/image.png')}
+            style={styles.logo}
+            resizeMode="contain"
+          />
           <Text style={styles.logoText}>Concursojá</Text>
         </View>
 
+        {/* FORMULÁRIO */}
         <View style={styles.formContainer}>
           <Text style={styles.label}>Email</Text>
           <TextInput
@@ -90,6 +98,11 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     marginBottom: 40,
   },
+  logo: {
+    width: 120,
+    height: 120,
+    marginBottom: 10,
+  },
   logoText: {
     fontSize: 32,
     fontWeight: 'regular',
@@ -114,7 +127,7 @@ const styles = StyleSheet.create({
   },
   input: {
     borderWidth: 1,
-    borderColor: '#000000ff',
+    borderColor: '#000',
     borderRadius: 5,
     padding: 12,
     fontSize: 16,
